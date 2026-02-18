@@ -1,0 +1,413 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    background-color: rgb(235, 231, 231);
+}
+.header{
+    margin-top: 20px;
+    width: 1,140px;
+    display: flex;
+   align-items: center;
+    width: 100%;
+    justify-content: space-evenly;
+}
+header img{
+    width: 130px;
+    height: 40px;
+}
+
+.head ul{
+    display: flex;
+    color: gray;
+    gap: 48px;
+}
+.hdbtn{
+    width: 80px;
+    border-radius: 12px;
+    height: 40px;
+    background-color: black;
+    color: white;
+}
+.section{
+    display: flex;
+    width: 1,310px;
+    justify-content: space-around;
+    top: 32px;
+    margin-top: 100px;
+    margin-left: 65px;
+
+
+}
+.sybtitle{
+    width: 560px;
+    font-size: 60px;
+    line-height: 130%;
+    
+
+}
+.sybtext{
+    width: 560px;
+    margin-top: 32px;
+    font-size: 23px;
+    color: gray;
+    line-height: 130%;
+}
+.sybtext2{
+    width: 140px;
+    margin-left: 24px;
+    margin-top: 48px;
+    font-size: 16px;
+    color: gray;
+    line-height: 120%;
+}
+.img{
+    width:100%;
+    height: 50%;
+}
+.btn{
+    background-color: orange;
+    border: none;
+    margin-top: 48px;
+    width: 160px;
+    height: 40px;
+    border-radius: 12px;
+}
+.div1{
+    display: flex;
+    
+}
+.container2{
+    margin-top: 160px;
+    text-align: center;
+    width: 1,310px;
+    height: 572px;
+}
+.sybtitle2{
+    font-size: 54px;
+    line-height: 65px;
+}
+.sybtext3{
+    color: gray;
+    font-size: 54px;
+    text-decoration: line-through;
+}
+.section2{
+    display: flex;
+    width: 1,310px;
+    gap: 65px;
+    margin: 65px 65px;
+
+}
+.syber2 h4{
+    font-size: 32px;
+    line-height: 40px;
+
+}
+.syber2 p{
+    color: gray;
+    font-size: 24px;
+    margin-top: 10px;
+}
+.button{
+    margin-top: 155px;
+    gap: 30px;
+}
+
+.btn2{
+    background-color: orange;
+    width: 162px;
+    height: 32px;
+    border: none;
+    color: black;
+    border-radius: 12px;
+}
+.btn3{
+   
+    background-color: palevioletred;
+    width: 162px;
+    height: 32px;
+    border: none;
+    color: black;
+    border-radius: 12px;
+}
+.sybtitle3{
+    font-size: 54px;
+    line-height: 70px;
+    text-align: center;
+    
+}
+.img2{
+    margin-top: 48px;
+   width: 1,269px;
+   height: 821px;
+    margin-left: 95px;
+   
+}
+.sybtext4{
+     margin-top: 48px;
+    color: gray;
+    text-align: center;
+    font-size: 34px;
+    line-height: 40px;
+   
+}
+.sybtext4 img{
+    width: 207px;
+    height: 47px;
+    margin-top: 48px;
+
+}
+.sybtitle4{
+    font-size: 54px;
+    text-align: center;
+    
+    
+}
+.section3{
+    margin-top: 170px;
+}
+.div2{
+    width: 400px;
+    height: 248px;
+    border-radius: 16px;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.sybtitle5{
+   
+   margin: 24px ;
+    font-size: 15px;
+    
+
+}
+.sybtext5{
+    margin: 24px;
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 14px;
+}
+.sybimg{
+    display:flex ;
+    margin: 24px;
+    
+}
+.sybimg img{
+    width: 48px;
+    height: 48px;
+    
+    
+}
+.cls{
+    display: flex;
+    gap: 24px;
+    margin-top: 48px;
+    justify-content:center;
+}
+.kicdiv{
+    margin-left: 20px;
+}
+.kicdiv h4{
+    margin-bottom: 8px;font-size: 16px;
+
+}
+.kicdiv p{
+    font-size: 16px;
+    line-height: 24px;
+
+}
+.div3{
+    width: 400px;
+    height: 290px;
+    border-radius: 16px;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+}
+.div4{
+    width: 384px;
+    height: 264px;
+    border-radius: 16px;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+}
+.image{
+    flex-wrap: wrap;
+    display: flex;
+     gap: 24px;
+     justify-content: center;
+     align-items: center;
+     margin-top: 91px;
+}
+
+.section4{
+    margin-top: 178px;
+}
+.section4 h3{
+ font-size: 54px;
+ text-align: center;
+ line-height: 71px;
+}
+
+.sybcont{
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+
+}
+.cont{
+    width: 642px;
+    height: 651px;
+    background-color: white;
+    text-align: center;
+    justify-content: center;
+     align-items: center;
+     border-radius: 16px;
+     margin-bottom: 160px;
+}
+.sybtitle6{
+    font-size: 32px;
+    line-height: 40px;
+    margin-top: 56px;
+}
+.sybtext6{
+    margin-bottom: 65px;
+    color: gray;
+    font-size: 24px;
+    line-height: 31px;
+}
+.sybbtn{
+    border: none;
+    background-color: orangered;
+    color: white;
+    width: 262px;
+    height: 46px;
+    margin-bottom: 16px;
+    border-radius: 16px;
+}
+.fa-gitlab{
+    width: 28px;
+    height: 28px;
+    color: white;
+}
+.sybbtn2
+{border: none;
+    background-color: black;
+    color: white;
+    margin-bottom: 16px;
+    width: 262px;
+    height: 46px;
+    border-radius: 16px;
+}
+.sybbtn3
+{border: none;
+    background-color: dodgerblue;
+    color: white;
+    width: 262px;
+    height: 46px;
+    border-radius: 16px;
+}
+.fa-github{
+    width: 28px;
+    height: 28px;
+    color: white;
+}
+.fa-bitbucket{
+      width: 28px;
+    height: 28px;
+    color: white;  
+}
+.input{
+    margin-left: 56px;
+}
+.subte{
+    margin-top: 64px;
+    font-size: 24px;
+    color: gray;
+    line-height: 32px;
+}
+.git{
+    font-size: 24px;
+    width: 151px;
+    height: 31px;
+    border-radius: 16px;
+    background-color: plum;
+    border: none;
+    margin-top: 6px;
+}
+.works{
+    width: 530px;
+    height: 56px;
+    background-color: rgb(220, 223, 228);
+    border-radius: 16px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.fa-python{
+    color: dodgerblue;
+    width: 27px;
+    height: 27px;
+    font-size: 30px;
+}
+.fa-golang{
+    font-size: 30px;
+    color: aqua;
+
+}
+.fa-rust{
+    color: black;
+    font-size: 30px;
+}
+.fa-java{
+    font-size: 30px;
+}
+.fa-svelte{
+    color: orangered
+}
+.button2{
+width: 143px;
+height: 32px;
+background-color: black;
+color: white;
+border: none;
+border-radius: 16px;
+}
+.footer{
+    width: 1,440px;
+    height: 300px;
+    background-color:white
+}
+.fotdiv2{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.fotdiv{
+    padding: 50px;
+    
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.navig li{
+    color: gray;
+    margin-top: 10px ;
+    margin-bottom: 10px;
+    
+    font-size: 13px;
+}
+.navig{
+    margin-left: 170px;
+}
+
